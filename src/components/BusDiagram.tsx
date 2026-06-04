@@ -306,10 +306,10 @@ export default function BusDiagram({ selected, onSelect }: Props) {
         {/* ══════════════════════════════════════
             10. BRANDING "Cootranszipa"
             ══════════════════════════════════════ */}
-        <text x="452" y="176" textAnchor="middle" fontSize="22" fontWeight="900"
+        <text x="390" y="265" textAnchor="middle" fontSize="22" fontWeight="900"
           fontFamily="'Arial Black', 'Impact', sans-serif"
-          fill={C.red} letterSpacing="-0.5" opacity="0.92">Cootranszipa</text>
-        <rect x="340" y="181" width="224" height="2.5" rx="1" fill={C.red} opacity="0.35" />
+          fill="white" letterSpacing="-0.5" opacity="0.95">Cootranszipa</text>
+        <rect x="278" y="270" width="224" height="2" rx="1" fill="white" opacity="0.3" />
 
         {/* Número de placa / referencia lateral */}
         <text x="155" y="180" fontSize="9" fontWeight="700" fill="#888" fontFamily="sans-serif" opacity="0.9">SILA</text>

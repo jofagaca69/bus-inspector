@@ -6,9 +6,10 @@ interface Props {
 }
 
 const categoryMeta = {
-  tire:   { label: 'Llantas',  badgeCls: 'badge-tire'   },
-  brake:  { label: 'Frenos',   badgeCls: 'badge-brake'  },
-  engine: { label: 'Motor',    badgeCls: 'badge-engine' },
+  tire:   { label: 'Llantas', badgeCls: 'badge-tire'   },
+  brake:  { label: 'Frenos',  badgeCls: 'badge-brake'  },
+  engine: { label: 'Motor',   badgeCls: 'badge-engine' },
+  lights: { label: 'Luces',   badgeCls: 'badge-lights' },
 }
 
 export default function InfoPanel({ component, onClose }: Props) {
@@ -16,6 +17,8 @@ export default function InfoPanel({ component, onClose }: Props) {
 
   return (
     <div className="info-panel" role="dialog" aria-label={`Información: ${component.name}`}>
+      <div className="panel-drag-handle" aria-hidden="true" />
+
       <div className="panel-header">
         <div>
           <span className={`panel-category-badge ${meta.badgeCls}`}>{meta.label}</span>

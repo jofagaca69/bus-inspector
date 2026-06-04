@@ -9,7 +9,7 @@ export interface ComponentInfo {
   id: string
   name: string
   position: string
-  category: 'tire' | 'brake' | 'engine'
+  category: 'tire' | 'brake' | 'engine' | 'lights'
   description: string
   checks: CheckItem[]
   anomalies: string[]
